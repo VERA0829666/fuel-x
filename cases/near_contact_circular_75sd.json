@@ -1,0 +1,24 @@
+{
+  "case_name": "Near-contact circular 75% SD",
+  "description": "Circular metallic U-Zr fuel slug case close to the near-contact threshold.",
+  "parameters": {
+    "fuel_material": "metallic U-Zr",
+    "clad_inner_radius_mm": 6.75,
+    "geometry_mode": "按 target smeared density 反算等效燃料半径",
+    "target_smeared_density_percent": 75.0,
+    "fuel_slug_shape": "circular",
+    "ellipse_axis_ratio": 1.0,
+    "eccentricity_mm": 0.88,
+    "near_contact_threshold_mm": 0.050,
+    "bond_medium": "sodium bond",
+    "k_gap": 70.0,
+    "k_fuel": 15.0,
+    "q_flux": 100000.0,
+    "t_clad_inner": 600.0,
+    "alpha_fuel": 1.5e-5,
+    "E_fuel_GPa": 80.0,
+    "nu_fuel": 0.30,
+    "t_ref": 600.0,
+    "n_theta": 72
+  }
+}

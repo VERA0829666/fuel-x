@@ -1,0 +1,6 @@
+# FUEL-X v1.2 运行依赖
+# Python 3.10 及以上
+streamlit>=1.30
+pandas>=2.0
+numpy>=1.24
+plotly>=5.18
